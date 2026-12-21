@@ -12,7 +12,7 @@
 | test cases | PASS | local check 2026-12-21 |
 | pricing $6/$20 | PASS | local check 2026-12-21 |
 | Video demo | PARTIAL | docs/SHORT_VIDEO_SCRIPT.md (SCRIPT, not VIDEO) |
-| GitHub push | BLOCKED | awaiting Startohero sign-in to create repos |
-| Live verification | NOT VERIFIED | after push |
+| GitHub push | PASS | main, banner commit 5db5154 |
+| Live verification | PASS | repo public, README + 6 banners render, 10 topics verified 2026-12-21 |
 
-Final: CONDITIONAL READY (local package), NOT READY TO LAUNCH until push + live verification.
+Final: CONDITIONAL READY — all gates PASS except video demo is SCRIPT only (PARTIAL). READY TO LAUNCH after video is published and embedded.
